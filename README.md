@@ -23,11 +23,3 @@ When measuring semantic similarity using Cosine Similarity between word vectors 
 
 
 * **Calculation & Execution:** Computing the Cosine Similarity yields a similarity score of approximately **0.98** between $\vec{v}_1$ and $\vec{v}_2$ (indicating strong semantic proximity), whereas the similarity between $\vec{v}_1$ and $\vec{v}_3$ is approximately **0.18** (indicating semantic divergence). This demonstrates the model's ability to accurately capture contextual meaning.
-
-
-
-2. Launch and run the notebook using Jupyter:
-```bash
-jupyter notebook Shayma_Azhrani_GATE_Arabic_Domain_Semantic_Space_Lab.ipynb
-
-```
