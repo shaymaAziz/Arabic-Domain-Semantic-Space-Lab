@@ -24,24 +24,6 @@ When measuring semantic similarity using Cosine Similarity between word vectors 
 
 * **Calculation & Execution:** Computing the Cosine Similarity yields a similarity score of approximately **0.98** between $\vec{v}_1$ and $\vec{v}_2$ (indicating strong semantic proximity), whereas the similarity between $\vec{v}_1$ and $\vec{v}_3$ is approximately **0.18** (indicating semantic divergence). This demonstrates the model's ability to accurately capture contextual meaning.
 
-## ❓ Expected Exam & Assessment Questions (with Model Answers)
-
-* **Question 1:** Why is Cosine Similarity preferred over Euclidean Distance when comparing semantic text vectors?
-* **Model Answer:** Euclidean distance is sensitive to vector magnitude, which varies with text or document length. Cosine similarity measures the angle between vectors regardless of their magnitude, making it a more accurate metric for pure semantic similarity.
-
-
-* **Question 2:** How does Domain Adaptation impact the performance of Arabic semantic spaces?
-* **Model Answer:** Arabic is rich in morphology and derivation. Training a semantic space on a general domain is often insufficient for understanding domain-specific terminology (e.g., medical or technical terms). Domain fine-tuning adjusts vector weights to align accurately with specialized contexts.
-
-
-
-## 🚀 How to Run
-
-1. Clone the repository via terminal:
-```bash
-git clone https://github.com/your-username/Arabic-Domain-Semantic-Space-Lab.git
-
-```
 
 
 2. Launch and run the notebook using Jupyter:
